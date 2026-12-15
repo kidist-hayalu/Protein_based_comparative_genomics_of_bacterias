@@ -1,0 +1,11 @@
+species,strain,phylum,assembly_accession
+Escherichia coli,O157:H7 Sakai,Pseudomonadota,GCF_000008865.2
+Salmonella enterica,Typhimurium LT1,Pseudomonadota,GCF_002193545.1
+Shigella flexneri,2a str. 301,Pseudomonadota,GCF_000006925.2
+Vibrio cholerae,O1 El Tor N16961,Pseudomonadota,GCF_000006745.1
+Yersinia enterocolitica,8081,Pseudomonadota,GCF_000009345.1
+Campylobacter jejuni,NCTC 11168,Campylobacterota,GCF_000009085.1
+Helicobacter pylori,26695,Campylobacterota,GCF_000307795.1
+Clostridioides difficile,630,Bacillota,GCF_000009205.2
+Bacillus cereus,ATCC 14579,Bacillota,GCF_006094295.1
+Bacteroides fragilis,638R,Bacteroidota,GCF_000210835.1

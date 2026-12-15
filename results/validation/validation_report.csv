@@ -1,0 +1,11 @@
+Species,Protein_records,Valid_records,Duplicate_IDs,Invalid_records,Empty_records,Unique_sequences,Status
+bacillus_cereus,5287,5287,0,0,0,5287,PASS
+bacteroides_fragilis,4220,4220,0,0,0,4220,PASS
+campylobacter_jejuni,1572,1572,0,0,0,1571,PASS
+clostridioides_difficile,3759,3759,0,0,0,3759,PASS
+escherichia_coli,5155,5155,0,0,0,5013,PASS
+helicobacter_pylori,1426,1426,0,0,0,1426,PASS
+salmonella_enterica,4390,4390,0,0,0,4390,PASS
+shigella_flexneri,4313,4313,0,0,0,3961,PASS
+vibrio_cholerae,3447,3447,0,0,0,3447,PASS
+yersinia_enterocolitica,4059,4059,0,0,0,4059,PASS
