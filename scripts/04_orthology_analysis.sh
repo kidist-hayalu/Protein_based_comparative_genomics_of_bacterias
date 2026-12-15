@@ -4,9 +4,9 @@ set -Eeuo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 INPUT_DIR="$PROJECT_DIR/data/processed/proteomes"
-OUTPUT_DIR="$PROJECT_DIR/results/orthology"
+OUTPUT_PARENT="$PROJECT_DIR/results/orthology"
+OUTPUT_DIR="$OUTPUT_PARENT/run1"
 
-mkdir -p "$OUTPUT_DIR"
 THREADS=4
 
 PROTEOM_COUNT=$(find "$INPUT_DIR" -maxdepth 1 -type f -name "*.faa" | wc -l)
@@ -16,6 +16,8 @@ if [[ "$PROTEOM_COUNT" -ne 10 ]]; then
 	echo "Found: $PROTEOM_COUNT"
 	exit 1
 fi
+
+mkdir -p "$OUTPUT_PARENT"
 
 echo "Starting OrthoFinder"
 echo "Species: $PROTEOM_COUNT"
