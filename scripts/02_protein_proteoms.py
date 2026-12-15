@@ -37,7 +37,6 @@ for fasta_file in sorted(RAW_DIR.glob("*.faa")):
 
         sequence = str(record.seq).upper()
 
-        # Remove a terminal stop symbol for protein analysis.
         if sequence.endswith("*"):
             sequence = sequence[:-1]
 
@@ -59,7 +58,6 @@ for fasta_file in sorted(RAW_DIR.glob("*.faa")):
         output_records.append(record)
         sequence_set.add(sequence)
 
-    # Stop rather than silently passing questionable data onward.
     status = "PASS"
 
     if not records or duplicate_ids or invalid_records or empty_records:
