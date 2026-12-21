@@ -24,7 +24,7 @@ bash scripts/01_download_proteomes.sh
 
 #Validate proteins
 echo "STAGE 2: Validating proteomes"
-python scripts/02_validate_proteomes.py
+python scripts/02_protein_proteomes.py
 
 #Calculate proteome statistics
 echo "STAGE 3: Proteome statistics"

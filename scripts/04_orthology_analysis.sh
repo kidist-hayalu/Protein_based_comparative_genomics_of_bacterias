@@ -5,7 +5,7 @@ set -Eeuo pipefail
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 INPUT_DIR="$PROJECT_DIR/data/processed/proteomes"
 OUTPUT_PARENT="$PROJECT_DIR/results/orthology"
-OUTPUT_DIR="$OUTPUT_PARENT/run1"
+OUTPUT_DIR="$OUTPUT_PARENT/run2"
 
 THREADS=4
 
@@ -30,5 +30,3 @@ orthofinder \
 	-o "$OUTPUT_DIR"
 
 echo "OrthoFinder completed"
-
-
