@@ -1,0 +1,7 @@
+==================================
+COMPARATIVE PROTEOMICS PIPELINE
+==================================
+Threads: 4
+Start: Mon Dec 21 11:41:17 PM EAT 2026
+STAGE 1: Downloading proteomes
+bash: scripts/01_download_proteomes.sh: No such file or directory
