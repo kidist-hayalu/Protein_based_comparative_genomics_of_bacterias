@@ -1,5 +1,7 @@
 from pathlib import Path
 import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
@@ -11,7 +13,7 @@ FIGURE_DIR = PROJECT_DIR / "results/figures"
 FIGURE_DIR.mkdir(parents=True, exist_ok=True)
 
 # Protein Count Comparison
-stats_file = STAT_DIR / "proteom_summary.csv"
+stats_file = STAT_DIR / "proteome_summary.csv"
 stats = pd.read_csv(stats_file)
 plt.figure(figsize=(12, 6))
 plt.bar(
