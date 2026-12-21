@@ -1,4 +1,5 @@
 from pathlib import Path
+import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
@@ -70,13 +71,19 @@ if gene_count_files:
 
     plt.figure(figsize=(14, 10))
 
+    log_counts = np.log1p(df.values)
+    positive_counts = log_counts[log_counts > 0]
+    color_max = np.percentile(positive_counts, 99) if positive_counts.size else 1.0
+
     plt.imshow(
-        df.values,
+        log_counts,
         aspect="auto",
-        interpolation="nearest"
+        interpolation="nearest",
+        vmin=0,
+        vmax=color_max
     )
 
-    plt.colorbar(label="Protein count per orthogroup")
+    plt.colorbar(label="log1p(protein count per orthogroup)")
 
     plt.xticks(
         range(len(df.columns)),
