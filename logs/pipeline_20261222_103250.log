@@ -1,0 +1,75 @@
+COMPARATIVE PROTEOMICS PIPELINE
+Threads: 4
+Start: Tue Dec 22 10:32:50 AM EAT 2026
+STAGE 3: Proteome statistics
+
+PROTEOME SUMMARY
+                 Species  Total_proteins  Standard_only_proteins  Proteins_with_nonstandard_residues  Average_length  Median_length  Minimum_length  Maximum_length  Average_molecular_weight_Da
+         bacillus_cereus            5287                    5287                                   0      282.395120          245.0              15            5017                 31794.740311
+    bacteroides_fragilis            4220                    4220                                   0      370.432227          323.5              26            2048                 41812.496132
+    campylobacter_jejuni            1572                    1571                                   1      317.905216          274.0              30            1517                 36000.783686
+clostridioides_difficile            3759                    3749                                  10      311.073690          267.0              25            2993                 35102.913724
+        escherichia_coli            5155                    5152                                   3      306.115228          255.0              14            5291                 33883.110111
+     helicobacter_pylori            1426                    1420                                   6      326.140252          276.0              37            2893                 36744.749686
+     salmonella_enterica            4390                    4387                                   3      311.538041          272.0              14            3824                 34416.734186
+       shigella_flexneri            4313                    4311                                   2      290.395085          253.0              21            1522                 32235.682916
+         vibrio_cholerae            3447                    3434                                  13      324.054830          280.0              23            4545                 35860.157088
+ yersinia_enterocolitica            4059                    4058                                   1      319.242424          281.0              14            3161                 35287.194399
+
+Results saved in: /mnt/d/Comparative_Genomics_Pipeline/results/proteome_statistics
+STAGE 4: OrthoFinder
+Starting OrthoFinder
+Species: 10
+THREADS: 4
+
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m10:33:00[0m[39;49m : Starting [0m[38;5;136;49mOrthoFinder[0m[39;49m v[0m[38;5;38;49m3.[0m[1;38;5;38;49m2[0m
+4 thread(s) for highly parallel tasks (BLAST searches etc.)
+4 thread(s) for OrthoFinder algorithm
+
+[1;38;5;136;49mOrthoFinder[0m[39;49m version [0m[1;38;5;38;49m3.2[0m[39;49m Copyright [0m[1;39;49m([0m[39;49mC[0m[1;39;49m)[0m[39;49m [0m[1;36;49m2014[0m[39;49m [0m[1;38;5;136;49mDavid Emms[0m
+
+[1;39;49mResults directory:[0m
+[39;49m    [0m[38;5;36;49m/mnt/d/Comparative_Genomics_Pipeline/results/orthology/run3/Results_Dec22/[0m
+
+Checking required programs are installed
+========================================
+[39;49mRunning with the recommended MSA tree inference by default. To revert to legacy method use [0m[32;49m"-M dendroblast"[0m[39;49m.[0m
+
+[39;49mTest can run [0m[32;49m"[0m[38;5;172;49mmcl[0m[32;49m"[0m[39;49m - [0m[1;32;49mok[0m
+[39;49mTest can run [0m[32;49m"[0m[38;5;172;49mfamsa[0m[32;49m"[0m[39;49m - [0m[1;32;49mok[0m
+[39;49mTest can run [0m[32;49m"[0m[38;5;172;49mfasttree[0m[32;49m"[0m[39;49m - [0m[1;32;49mok[0m
+
+Dividing up work for BLAST for parallel processing
+--------------------------------------------------
+Creating diamond databases ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   10/10 0:00:02
+
+Running diamond all-versus-all
+==============================
+Using 4 thread(s)
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m10:33:05[0m[39;49m : This may take some time[0m[33;49m...[0m
+Process Process-1:
+Traceback (most recent call last):
+  File "/home/kidist/miniconda3/envs/comparative_genomics/bin/src/orthofinder/utils/parallel_task_manager.py", line 758, in _i_spawn_processes
+    message = message_to_spawner.get(timeout=0.1)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kidist/miniconda3/envs/comparative_genomics/lib/python3.12/multiprocessing/queues.py", line 114, in get
+    raise Empty
+_queue.Empty
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kidist/miniconda3/envs/comparative_genomics/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/kidist/miniconda3/envs/comparative_genomics/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/kidist/miniconda3/envs/comparative_genomics/bin/src/orthofinder/utils/parallel_task_manager.py", line 782, in _i_spawn_processes
+    time.sleep(1)  # there wasn't anything this time, sleep then try again
+    ^^^^^^^^^^^^^
+KeyboardInterrupt
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ⠇  98/100 0:05:11
+
+[1;31mProgram terminated by user.[0m
+
+[38;5;136;49mOrthoFinder[0m[39;49m stopped after [0m[1;36;49m316.[0m[39;49m101859s[0m
+

@@ -52,7 +52,7 @@ for fasta_file in sorted(RAW_DIR.glob("*.faa")):
             )
             continue
 
-        # Preserve original identifiers and descriptions.
+        #Preserve original identifiers and descriptions.
         record.seq = record.seq.__class__(sequence)
 
         output_records.append(record)
@@ -87,18 +87,15 @@ for fasta_file in sorted(RAW_DIR.glob("*.faa")):
     print(f"{fasta_file.name}: {status}")
 
 report_file = REPORT_DIR / "validation_report.csv"
-
 with open(report_file, "w", newline="") as file:
 
     writer = csv.DictWriter(
         file,
         fieldnames=report[0].keys()
     )
-
     writer.writeheader()
     writer.writerows(report)
 
 print("\nValidation report saved:", report_file)
-
 if any(item["Status"] == "FAIL" for item in report):
     raise SystemExit("Validation failed. Correct the affected FASTA files.")

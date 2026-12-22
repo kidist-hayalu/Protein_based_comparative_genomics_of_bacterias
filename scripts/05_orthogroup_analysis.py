@@ -2,7 +2,6 @@ from pathlib import Path
 import pandas as pd
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-
 ORTHOLOGY_DIR = PROJECT_DIR / "results/orthology"
 OUTPUT_DIR = PROJECT_DIR / "results/orthology/summary"
 
@@ -18,10 +17,8 @@ if not gene_count_files:
     )
 
 gene_count_file = gene_count_files[-1]
-
 df = pd.read_csv(gene_count_file, sep="\t")
 
-# Remove the OrthoFinder Total column.
 species_columns = [
     col for col in df.columns
     if col not in ["Orthogroup", "Total"]
@@ -42,7 +39,6 @@ species_specific = df[
     (df[species_columns] > 0).sum(axis=1) == 1
 ]
 
-# Save results.
 shared.to_csv(
     OUTPUT_DIR / "shared_orthogroups.csv",
     index=False
@@ -55,9 +51,7 @@ species_specific.to_csv(
 
 # Count orthogroups per species.
 summary = []
-
 for species in species_columns:
-
     present = (df[species] > 0).sum()
     unique = (
         (df[species] > 0) &
@@ -71,7 +65,6 @@ for species in species_columns:
     })
 
 summary_df = pd.DataFrame(summary)
-
 summary_df.to_csv(
     OUTPUT_DIR / "orthogroup_summary.csv",
     index=False

@@ -6,7 +6,6 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-
 STAT_DIR = PROJECT_DIR / "results/proteome_statistics"
 ORTHOLOGY_DIR = PROJECT_DIR / "results/orthology"
 FIGURE_DIR = PROJECT_DIR / "results/figures"
@@ -30,7 +29,6 @@ plt.savefig(
     FIGURE_DIR / "protein_counts.png",
     dpi=300
 )
-
 plt.close()
 
 #Average Protein Length Comparison
@@ -39,18 +37,14 @@ plt.bar(
     stats["Species"],
     stats["Average_length"]
 )
-
 plt.xticks(rotation=45, ha="right")
 plt.ylabel("Average length (amino acids)")
 plt.title("Average Protein Length Across Species")
-
 plt.tight_layout()
-
 plt.savefig(
     FIGURE_DIR / "average_protein_length.png",
     dpi=300
 )
-
 plt.close()
 
 #Orthogroup Heatmap
@@ -59,16 +53,13 @@ gene_count_files = list(
 )
 
 if gene_count_files:
-
     df = pd.read_csv(
         gene_count_files[-1],
         sep="\t",
         index_col=0
     )
-
     if "Total" in df.columns:
         df = df.drop(columns=["Total"])
-
     plt.figure(figsize=(14, 10))
 
     log_counts = np.log1p(df.values)
@@ -82,27 +73,22 @@ if gene_count_files:
         vmin=0,
         vmax=color_max
     )
-
     plt.colorbar(label="log1p(protein count per orthogroup)")
-
     plt.xticks(
         range(len(df.columns)),
         df.columns,
         rotation=45,
         ha="right"
     )
-
     plt.xlabel("Species")
     plt.ylabel("Orthogroups")
     plt.title("Orthogroup Distribution Across Bacterial Species")
-
     plt.tight_layout()
 
     plt.savefig(
         FIGURE_DIR / "orthogroup_heatmap.png",
         dpi=300
     )
-
     plt.close()
 
 else:

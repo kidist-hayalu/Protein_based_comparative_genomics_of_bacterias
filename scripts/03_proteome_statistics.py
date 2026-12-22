@@ -6,14 +6,12 @@ from collections import Counter
 import statistics
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-
 PROTEIN_DIR = PROJECT_DIR / "data/processed/proteomes"
 OUTPUT_DIR = PROJECT_DIR / "results/proteome_statistics"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 STANDARD_AA = set("ACDEFGHIKLMNPQRSTVWY")
-
 summary = []
 composition_rows = []
 
@@ -29,23 +27,18 @@ for fasta_file in sorted(PROTEIN_DIR.glob("*.faa")):
     nonstandard_count = 0
 
     for record in records:
-
         sequence = str(record.seq).upper()
-
         lengths.append(len(sequence))
 
         # ProtParam calculations use the 20 standard amino acids.
         if sequence and set(sequence) <= STANDARD_AA:
 
             analysis = ProteinAnalysis(sequence)
-
             molecular_weights.append(
                 analysis.molecular_weight()
             )
-
             amino_acid_counts.update(sequence)
             standard_count += 1
-
         else:
             nonstandard_count += 1
 
@@ -94,5 +87,4 @@ composition_df.to_csv(
 
 print("\nPROTEOME SUMMARY")
 print(summary_df.to_string(index=False))
-
 print("\nResults saved in:", OUTPUT_DIR)
