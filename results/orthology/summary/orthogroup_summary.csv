@@ -1,0 +1,11 @@
+Species,Orthogroups_present,Species_specific_orthogroups
+bacillus_cereus,2204,204
+bacteroides_fragilis,1737,230
+campylobacter_jejuni,1192,9
+clostridioides_difficile,1881,133
+escherichia_coli,3435,72
+helicobacter_pylori,992,23
+salmonella_enterica,3148,10
+shigella_flexneri,2948,19
+vibrio_cholerae,2174,41
+yersinia_enterocolitica,2843,25
