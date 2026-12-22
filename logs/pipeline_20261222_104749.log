@@ -1,0 +1,32 @@
+COMPARATIVE PROTEOMICS PIPELINE
+Threads: 4
+Start: Tue Dec 22 10:47:49 AM EAT 2026
+STAGE 3: Proteome statistics
+
+PROTEOME SUMMARY
+                 Species  Total_proteins  Standard_only_proteins  Proteins_with_nonstandard_residues  Average_length  Median_length  Minimum_length  Maximum_length  Average_molecular_weight_Da
+         bacillus_cereus            5287                    5287                                   0      282.395120          245.0              15            5017                 31794.740311
+    bacteroides_fragilis            4220                    4220                                   0      370.432227          323.5              26            2048                 41812.496132
+    campylobacter_jejuni            1572                    1571                                   1      317.905216          274.0              30            1517                 36000.783686
+clostridioides_difficile            3759                    3749                                  10      311.073690          267.0              25            2993                 35102.913724
+        escherichia_coli            5155                    5152                                   3      306.115228          255.0              14            5291                 33883.110111
+     helicobacter_pylori            1426                    1420                                   6      326.140252          276.0              37            2893                 36744.749686
+     salmonella_enterica            4390                    4387                                   3      311.538041          272.0              14            3824                 34416.734186
+       shigella_flexneri            4313                    4311                                   2      290.395085          253.0              21            1522                 32235.682916
+         vibrio_cholerae            3447                    3434                                  13      324.054830          280.0              23            4545                 35860.157088
+ yersinia_enterocolitica            4059                    4058                                   1      319.242424          281.0              14            3161                 35287.194399
+
+Results saved in: /mnt/d/Comparative_Genomics_Pipeline/results/proteome_statistics
+STAGE 4: OrthoFinder
+Starting OrthoFinder
+Species: 10
+THREADS: 4
+ERROR: non-default output directory already exists: /mnt/d/Comparative_Genomics_Pipeline/results/orthology/run3/
+
+
+[1;31mOrthoFinder stopped because of the error above.[0m
+[39;49mIf the message does not say how to fix it, search for it at [0m[4;94;49mhttps://github.com/OrthoFinder/OrthoFinder/issues,[0m[39;49m or open an issue there with the command you ran and the [0m
+[39;49merror.[0m
+
+[38;5;136;49mOrthoFinder[0m[39;49m stopped after [0m[1;36;49m0.[0m[39;49m090053s[0m
+
