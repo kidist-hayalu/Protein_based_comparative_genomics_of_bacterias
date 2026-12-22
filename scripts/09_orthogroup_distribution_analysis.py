@@ -382,12 +382,6 @@ def save_figure(fig, figure_dir, filename):
         dpi=DPI,
         bbox_inches="tight"
     )
-
-    fig.savefig(
-        figure_dir / f"{filename}.pdf",
-        bbox_inches="tight"
-    )
-
     plt.close(fig)
 
 def plot_category_distribution(category_summary, figure_dir):
@@ -425,10 +419,7 @@ def plot_category_distribution(category_summary, figure_dir):
         "orthogroup_category_distribution"
     )
 
-def plot_species_specific(
-    specific_summary,
-    figure_dir
-):
+def plot_species_specific(specific_summary, figure_dir):
 
     plot_data = specific_summary.sort_values(
         "Species_specific_orthogroups",
@@ -548,11 +539,7 @@ def plot_copy_number_variation(variation, figure_dir):
         "copy_number_variation_distribution"
     )
 
-def plot_variable_orthogroups(
-    counts,
-    variation,
-    figure_dir
-):
+def plot_variable_orthogroups(counts, variation, figure_dir):
 
     selected = variation.dropna(
         subset=["CV_present_species"]
@@ -563,12 +550,8 @@ def plot_variable_orthogroups(
         return
 
     selected_ids = selected["Orthogroup"].tolist()
-
     heatmap_data = counts.loc[selected_ids]
-
-    # Log transformation improves visual comparison
     transformed = np.log1p(heatmap_data)
-
     fig_height = max(8, len(selected_ids) * 0.23)
 
     fig, ax = plt.subplots(
@@ -602,10 +585,7 @@ def plot_variable_orthogroups(
         "top_variable_orthogroups_heatmap"
     )
 
-def plot_species_orthogroup_counts(
-    species_summary,
-    figure_dir
-):
+def plot_species_orthogroup_counts(species_summary, figure_dir):
 
     fig, ax = plt.subplots(figsize=(11, 6))
 

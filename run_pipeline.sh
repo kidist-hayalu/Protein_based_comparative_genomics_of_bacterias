@@ -42,6 +42,10 @@ python scripts/05_orthogroup_analysis.py
 echo "STAGE 6: Phylogenetic analysis"
 python scripts/06_phylogeny.py
 
+#Orthogroup distribution analysis
+echo "STAGE 8: Orthogroup distribution analysis"
+python scripts/09_orthogroup_distribution_analysis.py
+
 #Visualization
 echo "STAGE 7: Visualization"
 python scripts/07_visualization.py

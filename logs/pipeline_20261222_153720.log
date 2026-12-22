@@ -1,0 +1,211 @@
+COMPARATIVE PROTEOMICS PIPELINE
+Threads: 4
+Start: Tue Dec 22 03:37:20 PM EAT 2026
+STAGE 3: Proteome statistics
+
+PROTEOME SUMMARY
+                 Species  Total_proteins  Standard_only_proteins  Proteins_with_nonstandard_residues  Average_length  Median_length  Minimum_length  Maximum_length  Average_molecular_weight_Da
+         bacillus_cereus            5287                    5287                                   0      282.395120          245.0              15            5017                 31794.740311
+    bacteroides_fragilis            4220                    4220                                   0      370.432227          323.5              26            2048                 41812.496132
+    campylobacter_jejuni            1572                    1571                                   1      317.905216          274.0              30            1517                 36000.783686
+clostridioides_difficile            3759                    3749                                  10      311.073690          267.0              25            2993                 35102.913724
+        escherichia_coli            5155                    5152                                   3      306.115228          255.0              14            5291                 33883.110111
+     helicobacter_pylori            1426                    1420                                   6      326.140252          276.0              37            2893                 36744.749686
+     salmonella_enterica            4390                    4387                                   3      311.538041          272.0              14            3824                 34416.734186
+       shigella_flexneri            4313                    4311                                   2      290.395085          253.0              21            1522                 32235.682916
+         vibrio_cholerae            3447                    3434                                  13      324.054830          280.0              23            4545                 35860.157088
+ yersinia_enterocolitica            4059                    4058                                   1      319.242424          281.0              14            3161                 35287.194399
+
+Results saved in: /mnt/d/Comparative_Genomics_Pipeline/results/proteome_statistics
+STAGE 4: OrthoFinder
+Starting OrthoFinder
+Species: 10
+THREADS: 4
+
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:37:30[0m[39;49m : Starting [0m[38;5;136;49mOrthoFinder[0m[39;49m v[0m[38;5;38;49m3.[0m[1;38;5;38;49m2[0m
+4 thread(s) for highly parallel tasks (BLAST searches etc.)
+4 thread(s) for OrthoFinder algorithm
+
+[1;38;5;136;49mOrthoFinder[0m[39;49m version [0m[1;38;5;38;49m3.2[0m[39;49m Copyright [0m[1;39;49m([0m[39;49mC[0m[1;39;49m)[0m[39;49m [0m[1;36;49m2014[0m[39;49m [0m[1;38;5;136;49mDavid Emms[0m
+
+[1;39;49mResults directory:[0m
+[39;49m    [0m[38;5;36;49m/mnt/d/Comparative_Genomics_Pipeline/results/orthology/run_20261222_153726/Results_Dec22/[0m
+
+Checking required programs are installed
+========================================
+[39;49mRunning with the recommended MSA tree inference by default. To revert to legacy method use [0m[32;49m"-M [0m
+[32;49mdendroblast"[0m[39;49m.[0m
+
+[39;49mTest can run [0m[32;49m"[0m[38;5;172;49mmcl[0m[32;49m"[0m[39;49m - [0m[1;32;49mok[0m
+[39;49mTest can run [0m[32;49m"[0m[38;5;172;49mfamsa[0m[32;49m"[0m[39;49m - [0m[1;32;49mok[0m
+[39;49mTest can run [0m[32;49m"[0m[38;5;172;49mfasttree[0m[32;49m"[0m[39;49m - [0m[1;32;49mok[0m
+
+Dividing up work for BLAST for parallel processing
+--------------------------------------------------
+Creating diamond databases ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   10/10 0:00:02
+
+Running diamond all-versus-all
+==============================
+Using 4 thread(s)
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:37:36[0m[39;49m : This may take some time[0m[33;49m...[0m
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   100/100 0:07:36
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:45:13[0m[39;49m : Done all-versus-all sequence search[0m
+
+Running OrthoFinder algorithm
+-----------------------------
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:45:14[0m[39;49m : Initial processing of each species[0m
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   10/10 0:00:02
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:45:17[0m[39;49m : Connected putative homologues[0m
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   10/10 0:00:00
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:45:31[0m[39;49m : Ran MCL[0m
+
+Writing orthogroups to file
+---------------------------
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:47:42[0m[39;49m : Done orthogroups[0m
+
+Analysing Orthogroups
+=====================
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:47:43[0m[39;49m : Starting MSA/Trees[0m
+Species tree: Using 517 orthogroups with minimum of 70.0% of species having single-copy genes in 
+any orthogroup
+
+Inferring multiple sequence alignments for species tree
+-------------------------------------------------------
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   517/517 0:01:34
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m15:49:21[0m[39;49m : Scheduling species tree inference from concatenated alignment[0m
+
+Inferring remaining multiple sequence alignments and gene trees
+---------------------------------------------------------------
+
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   4041/4041 0:12:00
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:01:22[0m[39;49m : Done species tree inference[0m
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:01:22[0m[39;49m : Done MSA/Trees[0m
+
+Best outgroup(s) for species tree
+---------------------------------
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:01:22[0m[39;49m : Starting STRIDE[0m
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:01:38[0m[39;49m : Done STRIDE[0m
+Observed 84 well-supported, non-terminal duplications. 83 support the best roots and 1 contradict
+them.
+Best outgroups for species tree:
+  bacteroides_fragilis, bacillus_cereus, clostridioides_difficile
+  bacillus_cereus, clostridioides_difficile
+  campylobacter_jejuni, helicobacter_pylori
+  helicobacter_pylori, campylobacter_jejuni, bacteroides_fragilis, bacillus_cereus, 
+clostridioides_difficile
+  bacteroides_fragilis
+
+WARNING: Multiple potential species tree roots were identified, only one will be analysed.
+
+Reconciling gene trees and species tree
+---------------------------------------
+Outgroup: bacteroides_fragilis, bacillus_cereus, clostridioides_difficile
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:01:39[0m[39;49m : Starting reconciliation and orthologs[0m
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:01:39[0m[39;49m : Inferring orthologs from gene trees[0m
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   2601/2601 0:00:39
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:02:18[0m[39;49m : Done of orthologs[0m
+
+Writing results files
+=====================
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:02:19[0m[39;49m : Start writing hierarchical orthogroups files[0m
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:02:19[0m[39;49m : Converting MSA/Trees[0m
+WARNING: 2 gene names are in more than one species (e.g. WP_001144069.1, WP_001181005.1). So that the genes can be told apart, the gene names in Orthogroups.txt, Orthogroup_Sequences, the single-copy sequences and the "Other" column of Putative_Xenologs start with their species (<species>_<gene>).
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:04:33[0m[39;49m : Updating MSA/Trees[0m
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:06:37[0m[39;49m : Done updating MSA/Trees[0m
+Processing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   3255/3255 0:00:47
+[1;36;49m2026[0m[39;49m-[0m[1;36;49m12[0m[39;49m-[0m[1;36;49m22[0m[39;49m [0m[1;92;49m16:07:51[0m[39;49m : Done writing files[0m
+
+Summary: 
+ OrthoFinder assigned 31115 genes (82.7% of total) to 5512 orthogroups.                          
+ 50% of genes were in orthogroups with 6 or more genes (G50 was 6) and were contained in the     
+ largest 1766 orthogroups (O50 was 1766).                                                        
+ There were 321 orthogroups with all species present and 207 of these consisted entirely of      
+ single-copy genes.                                                                              
+
+[1;39;49mResults directory:[0m
+[39;49m    [0m[38;5;36;49m/mnt/d/Comparative_Genomics_Pipeline/results/orthology/run_20261222_153726/Results_Dec22/[0m
+
+[1;39;49mCITATION:[0m
+[39;49m When publishing work that uses [0m[38;5;136;49mOrthoFinder[0m[39;49m please cite:[0m
+[39;49m Emms D.M., Liu Y., Belcher L., Holmes J. & Kelly S. [0m[1;39;49m([0m[1;36;49m2026[0m[1;39;49m)[0m[39;49m, Nature Methods [0m[1;92;49m23:1327[0m[39;49m–[0m[1;36;49m1333[0m[39;49m, [0m]8;id=9548018;https://doi.org/10.1038/s41592-026-03126-6\[4;38;5;36;49mhttps://doi.org/10.1038/s41592-026-03126-6[0m]8;;\
+
+[39;49m If you use the species tree in your work then please also cite:[0m
+[39;49m Emms D.M. & Kelly S. [0m[1;39;49m([0m[1;36;49m2017[0m[1;39;49m)[0m[39;49m, MBE [0m[1;35;49m34[0m[1;39;49m([0m[1;36;49m12[0m[1;39;49m)[0m[39;49m: [0m[1;36;49m3267[0m[39;49m-[0m[1;36;49m3278[0m
+[39;49m Emms D.M. & Kelly S. [0m[1;39;49m([0m[1;36;49m2018[0m[1;39;49m)[0m[39;49m, bioRxiv [0m]8;id=9548022;https://doi.org/10.1101/267914\[4;38;5;36;49mhttps://doi.org/10.1101/267914[0m]8;;\
+
+[38;5;136;49mOrthoFinder[0m[39;49m finished in [0m[1;32;49m1864.[0m[32;49m833866[0m[39;49ms[0m
+
+OrthoFinder completed
+STAGE 5: Orthogroup analysis
+Orthogroups shared by all species: 321
+Species-specific orthogroups: 766
+                 Species  Orthogroups_present  Species_specific_orthogroups
+         bacillus_cereus                 2204                           204
+    bacteroides_fragilis                 1737                           230
+    campylobacter_jejuni                 1192                             9
+clostridioides_difficile                 1881                           133
+        escherichia_coli                 3435                            72
+     helicobacter_pylori                  992                            23
+     salmonella_enterica                 3148                            10
+       shigella_flexneri                 2948                            19
+         vibrio_cholerae                 2174                            41
+ yersinia_enterocolitica                 2843                            25
+STAGE 6: Phylogenetic analysis
+Tree file: /mnt/d/Comparative_Genomics_Pipeline/results/orthology/run_20261222_153726/Results_Dec22/Species_Tree/SpeciesTree_rooted.txt
+Number of species: 10
+
+Species in the tree:
+clostridioides_difficile
+bacillus_cereus
+bacteroides_fragilis
+vibrio_cholerae
+yersinia_enterocolitica
+salmonella_enterica
+shigella_flexneri
+escherichia_coli
+helicobacter_pylori
+campylobacter_jejuni
+
+Phylogenetic tree saved.
+STAGE 8: Orthogroup distribution analysis
+ORTHOGROUP DISTRIBUTION ANALYSIS
+Multiple gene-count files found.
+Using the most recently modified file:
+/mnt/d/Comparative_Genomics_Pipeline/results/orthology/run_20261222_153726/Results_Dec22/Orthogroups/Orthogroups.GeneCount.tsv
+
+Input file: /mnt/d/Comparative_Genomics_Pipeline/results/orthology/run_20261222_153726/Results_Dec22/Orthogroups/Orthogroups.GeneCount.tsv
+Output directory: /mnt/d/Comparative_Genomics_Pipeline/results/orthogroup_analysis
+
+Loading OrthoFinder gene-count data...
+Orthogroups: 5512
+Species: 10
+Species names: bacillus_cereus, bacteroides_fragilis, campylobacter_jejuni, clostridioides_difficile, escherichia_coli, helicobacter_pylori, salmonella_enterica, shigella_flexneri, vibrio_cholerae, yersinia_enterocolitica
+
+Classifying orthogroups...
+
+Calculating copy-number variation...
+
+Calculating species-level statistics...
+
+Saving analysis tables...
+
+Generating figures...
+ANALYSIS COMPLETED SUCCESSFULLY
+
+Total orthogroups: 5512
+Species analysed: 10
+
+Category summary:
+        Category  Number_of_orthogroups  Percentage
+            Core                    321    5.823657
+       Accessory                   4425   80.279390
+Species-specific                    766   13.896952
+
+Results saved in: /mnt/d/Comparative_Genomics_Pipeline/results/orthogroup_analysis
+Figures saved in: /mnt/d/Comparative_Genomics_Pipeline/results/orthogroup_analysis/figures
+STAGE 7: Visualization
+Visualizations saved in: /mnt/d/Comparative_Genomics_Pipeline/results/figures
+PIPELINE COMPLETED
+Elapsed seconds: 1945
+End: Tue Dec 22 04:09:45 PM EAT 2026
+Log: logs/pipeline_20261222_153720.log
