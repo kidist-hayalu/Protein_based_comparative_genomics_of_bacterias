@@ -8,3 +8,4 @@ results/orthology/*
 !results/orthology/summary/
 !results/orthology/summary/**
 settings.json
+*/.pdf

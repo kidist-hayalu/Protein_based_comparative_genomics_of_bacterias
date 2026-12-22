@@ -1,0 +1,25 @@
+ORTHOGROUP DISTRIBUTION ANALYSIS
+Number of species: 10
+Total orthogroups: 5512
+
+ORTHOGROUP CATEGORIES
+Core: 321 (5.82%)
+Accessory: 4425 (80.28%)
+Species-specific: 766 (13.90%)
+
+CV_present_species
+Mean CV: 0.1546
+Median CV: 0.0000
+
+SPECIES-LEVEL SUMMARY
+                 Species  Total_protein_copies  Orthogroups_present  Orthogroups_absent  Mean_copy_number_per_present_orthogroup
+         bacillus_cereus                  3571                 2204                3308                                 1.620236
+    bacteroides_fragilis                  3108                 1737                3775                                 1.789292
+    campylobacter_jejuni                  1317                 1192                4320                                 1.104866
+clostridioides_difficile                  2906                 1881                3631                                 1.544923
+        escherichia_coli                  4693                 3435                2077                                 1.366230
+     helicobacter_pylori                  1149                  992                4520                                 1.158266
+     salmonella_enterica                  3970                 3148                2364                                 1.261118
+       shigella_flexneri                  4118                 2948                2564                                 1.396879
+         vibrio_cholerae                  2760                 2174                3338                                 1.269549
+ yersinia_enterocolitica                  3523                 2843                2669                                 1.239184

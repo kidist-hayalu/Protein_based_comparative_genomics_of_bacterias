@@ -1,0 +1,11 @@
+Species,Total_protein_copies,Orthogroups_present,Orthogroups_absent,Mean_copy_number_per_present_orthogroup
+bacillus_cereus,3571,2204,3308,1.6202359346642468
+bacteroides_fragilis,3108,1737,3775,1.7892918825561313
+campylobacter_jejuni,1317,1192,4320,1.1048657718120805
+clostridioides_difficile,2906,1881,3631,1.544922913343966
+escherichia_coli,4693,3435,2077,1.3662299854439592
+helicobacter_pylori,1149,992,4520,1.158266129032258
+salmonella_enterica,3970,3148,2364,1.2611181702668361
+shigella_flexneri,4118,2948,2564,1.3968792401628223
+vibrio_cholerae,2760,2174,3338,1.2695492180312788
+yersinia_enterocolitica,3523,2843,2669,1.2391839606049948
