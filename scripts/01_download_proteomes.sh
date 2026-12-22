@@ -10,7 +10,7 @@ RAW_DIR="$PROJECT_DIR/data/raw/proteins"
 
 mkdir -p "$DOWNLOAD_DIR" "$RAW_DIR"
 
-THREADS=4
+THREADS="${THREADS:-4}"
 
 CONDA_ENV="${CONDA_ENV:-comparative_genomics}"
 if command -v datasets >/dev/null 2>&1; then

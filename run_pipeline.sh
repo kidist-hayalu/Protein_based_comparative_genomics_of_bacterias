@@ -5,7 +5,7 @@ set -Eeuo pipefail
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$PROJECT_DIR"
 
-THREADS=4
+THREADS="${THREADS:-4}"
 
 mkdir -p logs
 LOG_FILE="logs/pipeline_$(date +%Y%m%d_%H%M%S).log"

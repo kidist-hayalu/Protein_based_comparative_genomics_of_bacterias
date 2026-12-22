@@ -7,12 +7,12 @@ INPUT_DIR="$PROJECT_DIR/data/processed/proteomes"
 OUTPUT_PARENT="$PROJECT_DIR/results/orthology"
 OUTPUT_DIR="$OUTPUT_PARENT/run4"
 
-THREADS=4
+THREADS="${THREADS:-4}"
 
 PROTEOM_COUNT=$(find "$INPUT_DIR" -maxdepth 1 -type f -name "*.faa" | wc -l)
 
-if [[ "$PROTEOM_COUNT" -ne 10 ]]; then
-	echo "ERROR: Expected 10 protein FASTA files."
+if [[ "$PROTEOM_COUNT" -lt 2 ]]; then
+	echo "ERROR: Expected atleast 2 protein FASTA files."
 	echo "Found: $PROTEOM_COUNT"
 	exit 1
 fi

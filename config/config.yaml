@@ -1,0 +1,17 @@
+project:
+  name: comparative_proteomics
+
+dataset:
+  manifest: data/metadata/dataset_manifest.csv
+  minimum_species: 2
+
+resources:
+  threads: 4
+
+orthology:
+  tool: orthofinder
+
+visualization:
+  format: png
+  dpi: 300
+  heatmap_transform: log1p
