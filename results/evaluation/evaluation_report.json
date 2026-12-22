@@ -1,0 +1,15 @@
+{
+    "evaluation_date": "2026-12-22T10:38:44.278170",
+    "checks": {
+        "Raw_protein_files": 10,
+        "Processed_protein_files": 10,
+        "Validation_report_exists": true,
+        "Proteome_summary_exists": true,
+        "Orthogroup_analysis_exists": true,
+        "Phylogenetic_tree_exists": true,
+        "Phylogenetic_figure_exists": true,
+        "All_ten_raw_files_present": true,
+        "All_ten_processed_files_present": true,
+        "Pipeline_outputs_complete": true
+    }
+}
