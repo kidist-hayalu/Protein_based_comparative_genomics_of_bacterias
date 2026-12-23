@@ -25,17 +25,17 @@ The analysis is protein-based: it compares predicted proteins and orthogroup mem
 
 ### Versions used
 Dependencies, tools and their versions reported by the `comparative_genomics` environment and its Bash environment:
-Python 3.12.16,
-Biopython 1.88,
-NumPy 2.5.5,
-pandas 3.1.2,
-Matplotlib 3.11.2,
-seaborn 0.13.2,
-PyYAML 6.0.3,
-NCBI Datasets CLI 18.42.0,
-OrthoFinder 3.2,
-Bash 5.3.9,
-UnZip 6.00,
+**Python** 3.12.16,
+**Biopython** 1.88,
+**NumPy** 2.5.5,
+**pandas** 3.1.2,
+**Matplotlib** 3.11.2,
+**seaborn** 0.13.2,
+**PyYAML** 6.0.3,
+**NCBI Datasets CLI** 18.42.0,
+**OrthoFinder** 3.2,
+**Bash** 5.3.9,
+**UnZip** 6.00,
 
 These are the versions in the environment used for the pipeline; `requirements.txt` does not pin package versions, so a fresh install may resolve different versions.
 
