@@ -23,6 +23,22 @@ The analysis is protein-based: it compares predicted proteins and orthogroup mem
 - OrthoFinder for orthogroup inference and species-tree generation
 - Bash to run the shell scripts (on Windows, use a Bash environment such as WSL)
 
+### Versions used
+Dependencies, tools and their versions reported by the `comparative_genomics` environment and its Bash environment:
+Python 3.12.16
+Biopython 1.88
+NumPy 2.5.5
+pandas 3.1.2
+Matplotlib 3.11.2
+seaborn 0.13.2
+PyYAML 6.0.3
+NCBI Datasets CLI 18.42.0
+OrthoFinder 3.2
+Bash 5.3.9
+UnZip 6.00
+
+These are the versions in the environment used for the pipeline; `requirements.txt` does not pin package versions, so a fresh install may resolve different versions.
+
 The scripts expect to be run from the project checkout and resolve data and output paths relative to their own location.
 
 ## Running the pipeline
@@ -34,7 +50,7 @@ python -m pip install -r requirements.txt
 bash run_pipeline.sh
 ```
 
-The runner executes the workflow in order: manifest validation, download, raw-input validation, proteome processing, processed-input validation, statistics, OrthoFinder, orthogroup analysis, phylogeny, visualization, and orthogroup distribution analysis. It writes a timestamped log to `logs/`. The evaluation step is available separately and should be run after the pipeline:
+The runner executes the workflow in order: manifest validation, download, raw-input validation, proteome processing, processed-input validation, statistics, OrthoFinder, orthogroup analysis, phylogeny, visualization, orthogroup distribution analysis, and pipeline evaluation. It writes a timestamped log to `logs/`. To run only the evaluation again after changing or restoring outputs, use:
 
 ```bash
 python scripts/09_evaluation.py
@@ -63,7 +79,7 @@ python scripts/08_orthogroup_distribution_analysis.py --input path/to/Orthogroup
 - OrthoFinder runs and shared/species-specific orthogroup summaries are stored under `results/orthology/`.
 - Orthogroup distribution results are organized under `results/orthogroup_distribution_analysis/`, with an analysis summary, CSV tables, and generated figures.
 - Phylogeny outputs are stored under `results/phylogeny/`; general visualization outputs are under `results/figures/`.
-- The standalone evaluation writes `results/evaluation/evaluation_report.json`.
+- The final evaluation stage writes `results/evaluation/evaluation_report.json`; it can also be run on its own with `python scripts/09_evaluation.py`.
 - Pipeline run logs are written under `logs/`. Generated raw and processed proteome data are excluded from version control.
 
 ## Project layout

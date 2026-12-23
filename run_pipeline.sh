@@ -59,6 +59,10 @@ python scripts/07_visualization.py
 echo "STAGE 8: Orthogroup distribution analysis"
 python scripts/08_orthogroup_distribution_analysis.py
 
+#Pipeline evaluation
+echo "STAGE 9: Pipeline evaluation"
+python scripts/09_evaluation.py
+
 END_TIME=$SECONDS
 
 echo "PIPELINE COMPLETED"
