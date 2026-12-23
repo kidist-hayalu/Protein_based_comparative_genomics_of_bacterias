@@ -7,14 +7,14 @@ The analysis is protein-based: it compares predicted proteins and orthogroup mem
 ## What the pipeline does
 
 1. **Validate the dataset manifest:** checks the required manifest fields, assembly accessions, and expected ten-species dataset.
-2. **Retrieve proteomes:** — downloads protein FASTA files for the assemblies in the manifest using NCBI Datasets.
-3. **Validate and prepare sequences:** — checks downloaded and processed FASTA inputs, including duplicate identifiers, invalid amino-acid symbols, and empty records. Passing proteomes are written as cleaned FASTA files for downstream analysis.
-4. **Summarize proteomes:** — calculates protein counts and sequence-length statistics, molecular-weight summaries for proteins containing only standard amino acids, and amino-acid composition.
-5. **Infer orthogroups:** — runs OrthoFinder across the prepared proteomes to group proteins by inferred homology and infer a species tree.
-6. **Summarize orthogroups:** — reports orthogroups present in every species, species-specific groups, and per-species group counts.
-7. **Build visual summaries:** — creates charts for protein counts and average protein length, an orthogroup gene-count heatmap, and a visualization of the species tree.
-8. **Analyze orthogroup distribution:** — classifies groups as core, accessory, or species-specific and summarizes prevalence and copy-number variation. It also generates tables and figures for these results.
-9. **Evaluate outputs:** — checks for expected input and analysis outputs and writes a JSON evaluation report.
+2. **Retrieve proteomes:** downloads protein FASTA files for the assemblies in the manifest using NCBI Datasets.
+3. **Validate and prepare sequences:** checks downloaded and processed FASTA inputs, including duplicate identifiers, invalid amino-acid symbols, and empty records. Passing proteomes are written as cleaned FASTA files for downstream analysis.
+4. **Summarize proteomes:** calculates protein counts and sequence-length statistics, molecular-weight summaries for proteins containing only standard amino acids, and amino-acid composition.
+5. **Infer orthogroups:** runs OrthoFinder across the prepared proteomes to group proteins by inferred homology and infer a species tree.
+6. **Summarize orthogroups:** reports orthogroups present in every species, species-specific groups, and per-species group counts.
+7. **Build visual summaries:** creates charts for protein counts and average protein length, an orthogroup gene-count heatmap, and a visualization of the species tree.
+8. **Analyze orthogroup distribution:** classifies groups as core, accessory, or species-specific and summarizes prevalence and copy-number variation. It also generates tables and figures for these results.
+9. **Evaluate outputs:** checks for expected input and analysis outputs and writes a JSON evaluation report.
 
 ## Requirements
 
