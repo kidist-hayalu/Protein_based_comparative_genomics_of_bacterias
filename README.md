@@ -25,7 +25,7 @@ The analysis is protein-based: it compares predicted proteins and orthogroup mem
 
 ### Versions used
 Dependencies, tools and their versions reported by the `comparative_genomics` environment and its Bash environment:
-Python 3.12.16
+| Python 3.12.16|
 Biopython 1.88
 NumPy 2.5.5
 pandas 3.1.2
