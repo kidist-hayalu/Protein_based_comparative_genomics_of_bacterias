@@ -1,0 +1,11 @@
+species,fasta_file,protein_count,total_residues,duplicate_sequences,invalid_records
+Escherichia coli,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/escherichia_coli.faa,5155,1578024,142,0
+Salmonella enterica,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/salmonella_enterica.faa,4390,1367652,0,0
+Shigella flexneri,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/shigella_flexneri.faa,4313,1252474,352,0
+Vibrio cholerae,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/vibrio_cholerae.faa,3447,1117017,0,0
+Yersinia enterocolitica,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/yersinia_enterocolitica.faa,4059,1295805,0,0
+Campylobacter jejuni,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/campylobacter_jejuni.faa,1572,499747,1,0
+Helicobacter pylori,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/helicobacter_pylori.faa,1426,465076,0,0
+Clostridioides difficile,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/clostridioides_difficile.faa,3759,1169326,0,0
+Bacillus cereus,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/bacillus_cereus.faa,5287,1493023,0,0
+Bacteroides fragilis,/mnt/d/Comparative_Genomics_Pipeline/data/raw/proteins/bacteroides_fragilis.faa,4220,1563224,0,0

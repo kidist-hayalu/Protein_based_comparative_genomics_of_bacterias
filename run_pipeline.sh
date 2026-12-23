@@ -13,18 +13,27 @@ exec > >(tee -a "$LOG_FILE") 2>&1
 
 START_TIME=$SECONDS
 
-echo "COMPARATIVE PROTEOMICS PIPELINE"
+echo "Starting the Pipeline"
 
 echo "Threads: $THREADS"
 echo "Start: $(date)"
+
+#Validate Manifest
+python scripts/00_check_input.py --stage manifest
 
 #Download proteins
 echo "STAGE 1: Downloading proteomes"
 bash scripts/01_download_proteomes.sh
 
+#Validate downloaded fasta files
+python scripts/00_check_input.py --stage raw
+
 #Validate proteins
 echo "STAGE 2: Validating proteomes"
 python scripts/02_protein_proteomes.py
+
+#Validate processed proteoms
+python scripts/00_check_input.py --stage processed
 
 #Calculate proteome statistics
 echo "STAGE 3: Proteome statistics"
